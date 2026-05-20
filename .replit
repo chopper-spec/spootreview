@@ -1,0 +1,19 @@
+run = "python bot.py"
+modules = ["python-3.11"]
+
+[nix]
+channel = "stable-23.11"
+
+[unitTest]
+language = "python3"
+
+[debugger]
+support = true
+
+[debugger.interactive]
+transport = "localhost:0"
+startCommand = ["dap-python", "main.py"]
+
+[[ports]]
+localPort = 8080
+externalPort = 80

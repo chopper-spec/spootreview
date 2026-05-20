@@ -1,0 +1,28 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Database
+games.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+manage_games.py  # Optional - only needed for local management
